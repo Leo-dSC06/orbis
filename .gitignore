@@ -1,0 +1,44 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local environment files
+.env
+/server/.env
+.firebase
+
+# presentation and local study materials
+DOCUMENTACAO_APRESENTACAO.md
+DOCUMENTACAO_APRESENTACAO_RESUMIDA.md
+DIAGRAMA_ER_BANCO.md
+documentacao-orbis.docx
+
+# local tooling and temp files
+.agents/
+.claude/
+.tmp_docx/
+.tmp_docx.zip
+
+# local uploaded files
+server/uploads/*
+!server/uploads/.gitkeep
